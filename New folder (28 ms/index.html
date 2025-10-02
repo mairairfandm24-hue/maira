@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Versace - Luxury Perfumes</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+</head>
+<body>
+    <!-- Header Section -->
+    <header>
+        <div class="logo">
+            <h1>VERSACE</h1>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#collection">Collection</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section id="home" class="hero">
+        <div class="hero-content">
+            <h2>Elegance in Every Drop</h2>
+            <p>Discover the Essence of Versace</p>
+            <div class="cta-buttons">
+                <a href="#collection" class="btn primary-btn">Shop Now</a>
+                <a href="#collection" class="btn secondary-btn">Explore Collection</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about">
+        <div class="container">
+            <h2 class="section-title">About Versace</h2>
+            <div class="about-content">
+                <div class="about-image">
+                    <img src="https://via.placeholder.com/500x300/0033A0/FFFFFF?text=Versace+Story" alt="Versace Brand Story">
+                </div>
+                <div class="about-text">
+                    <p>Versace Perfume is a symbol of timeless luxury and sophistication. Crafted with passion, our fragrances are designed to leave a lasting impression.</p>
+                    <p>Each bottle encapsulates the essence of elegance, drawing inspiration from the rich heritage of Italian craftsmanship and the bold vision of our designers.</p>
+                    <p>Our commitment to excellence ensures that every fragrance tells a unique story, inviting you to experience the world of Versace.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Collection Section -->
+    <section id="collection" class="collection">
+        <div class="container">
+            <h2 class="section-title">Our Collection</h2>
+            <div class="filter-buttons">
+                <button class="filter-btn active" data-filter="all">All</button>
+                <button class="filter-btn" data-filter="men">For Men</button>
+                <button class="filter-btn" data-filter="women">For Women</button>
+                <button class="filter-btn" data-filter="unisex">Unisex</button>
+            </div>
+            <div class="products">
+                <!-- Product 1 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/0033A0/FFFFFF?text=Bright+Crystal" alt="Bright Crystal">
+                    </div>
+                    <div class="product-info">
+                        <h3>Bright Crystal</h3>
+                        <p class="price">$85.00</p>
+                        <div class="product-buttons">
+                            <a href="#" class="btn primary-btn">Add to Cart</a>
+                            <a href="#" class="btn secondary-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 2 -->
+                <div class="product-card" data-category="men">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/0033A0/FFFFFF?text=Eros" alt="Eros">
+                    </div>
+                    <div class="product-info">
+                        <h3>Eros</h3>
+                        <p class="price">$95.00</p>
+                        <div class="product-buttons">
+                            <a href="#" class="btn primary-btn">Add to Cart</a>
+                            <a href="#" class="btn secondary-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 3 -->
+                <div class="product-card" data-category="women">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/0033A0/FFFFFF?text=Dylan+Blue" alt="Dylan Blue">
+                    </div>
+                    <div class="product-info">
+                        <h3>Dylan Blue</h3>
+                        <p class="price">$110.00</p>
+                        <div class="product-buttons">
+                            <a href="#" class="btn primary-btn">Add to Cart</a>
+                            <a href="#" class="btn secondary-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+                <!-- Product 4 -->
+                <div class="product-card" data-category="unisex">
+                    <div class="product-image">
+                        <img src="https://via.placeholder.com/300x400/0033A0/FFFFFF?text=Versense" alt="Versense">
+                    </div>
+                    <div class="product-info">
+                        <h3>Versense</h3>
+                        <p class="price">$78.00</p>
+                        <div class="product-buttons">
+                            <a href="#" class="btn primary-btn">Add to Cart</a>
+                            <a href="#" class="btn secondary-btn">View Details</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Product Detail Section (Hidden by default, shown via JavaScript) -->
+    <section id="product-detail" class="product-detail hidden">
+        <div class="container">
+            <div class="product-detail-content">
+                <div class="product-detail-image">
+                    <img src="https://via.placeholder.com/500x600/0033A0/FFFFFF?text=Product+Image" alt="Product Image">
+                </div>
+                <div class="product-detail-info">
+                    <h2 class="product-name">Product Name</h2>
+                    <p class="product-price">$00.00</p>
+                    <div class="product-description">
+                        <p>Product description will appear here. This luxurious fragrance combines the finest ingredients to create a scent that is both captivating and memorable.</p>
+                    </div>
+                    <div class="product-notes">
+                        <div class="note">
+                            <h4>Top Notes</h4>
+                            <p>Bergamot, Lemon, Neroli</p>
+                        </div>
+                        <div class="note">
+                            <h4>Middle Notes</h4>
+                            <p>Jasmine, Rose, Ylang-Ylang</p>
+                        </div>
+                        <div class="note">
+                            <h4>Base Notes</h4>
+                            <p>Vanilla, Musk, Sandalwood</p>
+                        </div>
+                    </div>
+                    <div class="product-actions">
+                        <div class="quantity">
+                            <label for="quantity">Quantity:</label>
+                            <input type="number" id="quantity" name="quantity" min="1" value="1">
+                        </div>
+                        <button class="btn primary-btn">Add to Cart</button>
+                    </div>
+                </div>
+            </div>
+            <div class="product-reviews">
+                <h3>Customer Reviews</h3>
+                <div class="review">
+                    <div class="review-header">
+                        <h4>Jane Doe</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star-half-alt"></i>
+                        </div>
+                    </div>
+                    <p>This perfume is absolutely divine! The scent lasts all day and I receive compliments wherever I go.</p>
+                </div>
+                <div class="review">
+                    <div class="review-header">
+                        <h4>John Smith</h4>
+                        <div class="rating">
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                            <i class="fas fa-star"></i>
+                        </div>
+                    </div>
+                    <p>Elegant packaging and an even more elegant fragrance. Worth every penny!</p>
+                </div>
+            </div>
+            <div class="related-products">
+                <h3>You May Also Like</h3>
+                <div class="related-products-container">
+                    <!-- Related products will be added here -->
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="contact">
+        <div class="container">
+            <h2 class="section-title">Contact Us</h2>
+            <div class="contact-content">
+                <div class="contact-form">
+                    <form>
+                        <div class="form-group">
+                            <label for="name">Name</label>
+                            <input type="text" id="name" name="name" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="email">Email</label>
+                            <input type="email" id="email" name="email" required>
+                        </div>
+                        <div class="form-group">
+                            <label for="message">Message</label>
+                            <textarea id="message" name="message" rows="5" required></textarea>
+                        </div>
+                        <button type="submit" class="btn primary-btn">Send Message</button>
+                    </form>
+                </div>
+                <div class="contact-info">
+                    <div class="info-item">
+                        <i class="fas fa-map-marker-alt"></i>
+                        <p>123 Luxury Avenue, Fashion District, Milan, Italy</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-envelope"></i>
+                        <p>contact@versace-perfumes.com</p>
+                    </div>
+                    <div class="info-item">
+                        <i class="fas fa-phone"></i>
+                        <p>+1 (800) 555-VERSACE</p>
+                    </div>
+                    <div class="social-links">
+                        <a href="#" class="social-link"><i class="fab fa-instagram"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-facebook-f"></i></a>
+                        <a href="#" class="social-link"><i class="fab fa-twitter"></i></a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">
+                    <h2>VERSACE</h2>
+                    <p>Elegance in Every Drop</p>
+                </div>
+                <div class="footer-links">
+                    <div class="footer-column">
+                        <h3>Quick Links</h3>
+                        <ul>
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#about">About Us</a></li>
+                            <li><a href="#collection">Collection</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Information</h3>
+                        <ul>
+                            <li><a href="#">Terms & Conditions</a></li>
+                            <li><a href="#">Privacy Policy</a></li>
+                            <li><a href="#">Shipping Information</a></li>
+                            <li><a href="#">Returns & Exchanges</a></li>
+                        </ul>
+                    </div>
+                    <div class="footer-column">
+                        <h3>Newsletter</h3>
+                        <p>Subscribe to receive updates on new arrivals and special promotions.</p>
+                        <form class="newsletter-form">
+                            <input type="email" placeholder="Your Email Address" required>
+                            <button type="submit" class="btn primary-btn">Subscribe</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2023 Versace Perfumes. All Rights Reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
+
+<body>
+     
+</body>
+</html>
+
+
+
+
